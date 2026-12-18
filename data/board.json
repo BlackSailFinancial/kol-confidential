@@ -1,0 +1,1681 @@
+{
+  "site": "KOL CONFIDENTIAL",
+  "provisional": true,
+  "label": "PROVISIONAL",
+  "generatedAt": "2026-12-18T23:36:56.402Z",
+  "generatedAtET": "Dec 18, 2026, 6:36 PM ET",
+  "disclaimer": "Automated risk flags for consumer protection — not accusations and not trading signals.",
+  "rankingNote": "PROVISIONAL: no caller has a holder record yet, so every Trust Score is UNRANKED and rows follow Steven's caller-list order.",
+  "sources": {
+    "callers": "Steven's caller list with saved pump.fun profile identity snapshot (2026-11-12)",
+    "walletMap": "existing QFI pump.fun wallet cluster map snapshot (2026-10-08T08:40:56-04:00)",
+    "live": "DexScreener public API (token boosts, profiles, Solana pairs); pump.fun currently-live as secondary",
+    "probes": {
+      "dexscreenerBoosts": 200,
+      "dexscreenerProfiles": 200,
+      "dexscreenerPairs": 200,
+      "pumpFunCurrentlyLiveV3": 200,
+      "pumpFunFrontendApiLegacy": 530
+    }
+  },
+  "rows": [
+    {
+      "listRank": 1,
+      "handle": "element69420",
+      "profileStatus": "SCREENED",
+      "followers": 41361,
+      "xHandle": "@Element69420",
+      "centsKept": null,
+      "centsKeptLabel": "Holder record not available yet",
+      "callsOnRecord": null,
+      "trustScore": null,
+      "trustStatus": "UNRANKED",
+      "trustNote": "No holder record (cents kept) available.",
+      "integrityScreen": "UNSCREENED",
+      "riskFlags": {
+        "cabalPreScreen": {
+          "label": "Cabal Pre-Screen",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "partial": false,
+          "checks": {
+            "repeatMint": {
+              "tier": "UNSCREENED",
+              "reason": "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked."
+            },
+            "coordinatedTiming": {
+              "tier": "UNSCREENED",
+              "reason": "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run."
+            },
+            "walletCluster": {
+              "tier": "UNSCREENED",
+              "reason": "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+            }
+          },
+          "reasons": [
+            "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked.",
+            "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run.",
+            "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+          ]
+        },
+        "rugRate": {
+          "label": "Rug Rate",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Full call-history outcomes are not populated yet, so the share of called coins that went to zero or were rugged could not be measured."
+          ]
+        },
+        "identity": {
+          "label": "Identity",
+          "kind": "risk flag",
+          "tier": "CLEAR",
+          "reasons": [
+            "Saved profile snapshot (2026-11-12) shows a consistent linked wallet, username, and X handle.",
+            "Longer-term identity history (repeat wallet/handle rotation) is not tracked yet; this reflects one saved snapshot."
+          ]
+        },
+        "disclosure": {
+          "label": "Disclosure",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Call text has not been read yet, so whether this caller states their position when calling could not be checked."
+          ]
+        }
+      },
+      "rank": 1,
+      "topFive": true
+    },
+    {
+      "listRank": 2,
+      "handle": "FrankieMelli",
+      "profileStatus": "SCREENED",
+      "followers": 25603,
+      "xHandle": "@FrankieMelli",
+      "centsKept": null,
+      "centsKeptLabel": "Holder record not available yet",
+      "callsOnRecord": null,
+      "trustScore": null,
+      "trustStatus": "UNRANKED",
+      "trustNote": "No holder record (cents kept) available.",
+      "integrityScreen": "UNSCREENED",
+      "riskFlags": {
+        "cabalPreScreen": {
+          "label": "Cabal Pre-Screen",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "partial": false,
+          "checks": {
+            "repeatMint": {
+              "tier": "UNSCREENED",
+              "reason": "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked."
+            },
+            "coordinatedTiming": {
+              "tier": "UNSCREENED",
+              "reason": "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run."
+            },
+            "walletCluster": {
+              "tier": "UNSCREENED",
+              "reason": "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+            }
+          },
+          "reasons": [
+            "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked.",
+            "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run.",
+            "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+          ]
+        },
+        "rugRate": {
+          "label": "Rug Rate",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Full call-history outcomes are not populated yet, so the share of called coins that went to zero or were rugged could not be measured."
+          ]
+        },
+        "identity": {
+          "label": "Identity",
+          "kind": "risk flag",
+          "tier": "CLEAR",
+          "reasons": [
+            "Saved profile snapshot (2026-11-12) shows a consistent linked wallet, username, and X handle.",
+            "Longer-term identity history (repeat wallet/handle rotation) is not tracked yet; this reflects one saved snapshot."
+          ]
+        },
+        "disclosure": {
+          "label": "Disclosure",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Call text has not been read yet, so whether this caller states their position when calling could not be checked."
+          ]
+        }
+      },
+      "rank": 2,
+      "topFive": true
+    },
+    {
+      "listRank": 3,
+      "handle": "0xkgc",
+      "profileStatus": "SCREENED",
+      "followers": 40889,
+      "xHandle": "@0xkgc",
+      "centsKept": null,
+      "centsKeptLabel": "Holder record not available yet",
+      "callsOnRecord": null,
+      "trustScore": null,
+      "trustStatus": "UNRANKED",
+      "trustNote": "No holder record (cents kept) available.",
+      "integrityScreen": "UNSCREENED",
+      "riskFlags": {
+        "cabalPreScreen": {
+          "label": "Cabal Pre-Screen",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "partial": false,
+          "checks": {
+            "repeatMint": {
+              "tier": "UNSCREENED",
+              "reason": "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked."
+            },
+            "coordinatedTiming": {
+              "tier": "UNSCREENED",
+              "reason": "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run."
+            },
+            "walletCluster": {
+              "tier": "UNSCREENED",
+              "reason": "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+            }
+          },
+          "reasons": [
+            "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked.",
+            "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run.",
+            "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+          ]
+        },
+        "rugRate": {
+          "label": "Rug Rate",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Full call-history outcomes are not populated yet, so the share of called coins that went to zero or were rugged could not be measured."
+          ]
+        },
+        "identity": {
+          "label": "Identity",
+          "kind": "risk flag",
+          "tier": "CLEAR",
+          "reasons": [
+            "Saved profile snapshot (2026-11-12) shows a consistent linked wallet, username, and X handle.",
+            "Longer-term identity history (repeat wallet/handle rotation) is not tracked yet; this reflects one saved snapshot."
+          ]
+        },
+        "disclosure": {
+          "label": "Disclosure",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Call text has not been read yet, so whether this caller states their position when calling could not be checked."
+          ]
+        }
+      },
+      "rank": 3,
+      "topFive": true
+    },
+    {
+      "listRank": 4,
+      "handle": "Anglio",
+      "profileStatus": "SCREENED",
+      "followers": 59005,
+      "xHandle": "@anglio",
+      "centsKept": null,
+      "centsKeptLabel": "Holder record not available yet",
+      "callsOnRecord": null,
+      "trustScore": null,
+      "trustStatus": "UNRANKED",
+      "trustNote": "No holder record (cents kept) available.",
+      "integrityScreen": "UNSCREENED",
+      "riskFlags": {
+        "cabalPreScreen": {
+          "label": "Cabal Pre-Screen",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "partial": true,
+          "checks": {
+            "repeatMint": {
+              "tier": "UNSCREENED",
+              "reason": "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked."
+            },
+            "coordinatedTiming": {
+              "tier": "UNSCREENED",
+              "reason": "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run."
+            },
+            "walletCluster": {
+              "tier": "CLEAR",
+              "reason": "Linked wallet is in the existing cluster map's trader records (seen among top traders on HOTLINE) but is not grouped in any flagged wallet cluster."
+            }
+          },
+          "reasons": [
+            "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked.",
+            "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run.",
+            "Linked wallet is in the existing cluster map's trader records (seen among top traders on HOTLINE) but is not grouped in any flagged wallet cluster."
+          ]
+        },
+        "rugRate": {
+          "label": "Rug Rate",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Full call-history outcomes are not populated yet, so the share of called coins that went to zero or were rugged could not be measured."
+          ]
+        },
+        "identity": {
+          "label": "Identity",
+          "kind": "risk flag",
+          "tier": "CLEAR",
+          "reasons": [
+            "Saved profile snapshot (2026-11-12) shows a consistent linked wallet, username, and X handle.",
+            "Longer-term identity history (repeat wallet/handle rotation) is not tracked yet; this reflects one saved snapshot."
+          ]
+        },
+        "disclosure": {
+          "label": "Disclosure",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Call text has not been read yet, so whether this caller states their position when calling could not be checked."
+          ]
+        }
+      },
+      "rank": 4,
+      "topFive": true
+    },
+    {
+      "listRank": 5,
+      "handle": "sh4vwty",
+      "profileStatus": "SCREENED",
+      "followers": 40410,
+      "xHandle": "@sh4vwty",
+      "centsKept": null,
+      "centsKeptLabel": "Holder record not available yet",
+      "callsOnRecord": null,
+      "trustScore": null,
+      "trustStatus": "UNRANKED",
+      "trustNote": "No holder record (cents kept) available.",
+      "integrityScreen": "UNSCREENED",
+      "riskFlags": {
+        "cabalPreScreen": {
+          "label": "Cabal Pre-Screen",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "partial": false,
+          "checks": {
+            "repeatMint": {
+              "tier": "UNSCREENED",
+              "reason": "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked."
+            },
+            "coordinatedTiming": {
+              "tier": "UNSCREENED",
+              "reason": "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run."
+            },
+            "walletCluster": {
+              "tier": "UNSCREENED",
+              "reason": "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+            }
+          },
+          "reasons": [
+            "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked.",
+            "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run.",
+            "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+          ]
+        },
+        "rugRate": {
+          "label": "Rug Rate",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Full call-history outcomes are not populated yet, so the share of called coins that went to zero or were rugged could not be measured."
+          ]
+        },
+        "identity": {
+          "label": "Identity",
+          "kind": "risk flag",
+          "tier": "CLEAR",
+          "reasons": [
+            "Saved profile snapshot (2026-11-12) shows a consistent linked wallet, username, and X handle.",
+            "Longer-term identity history (repeat wallet/handle rotation) is not tracked yet; this reflects one saved snapshot."
+          ]
+        },
+        "disclosure": {
+          "label": "Disclosure",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Call text has not been read yet, so whether this caller states their position when calling could not be checked."
+          ]
+        }
+      },
+      "rank": 5,
+      "topFive": true
+    },
+    {
+      "listRank": 6,
+      "handle": "SerConnorr",
+      "profileStatus": "SCREENED",
+      "followers": 43676,
+      "xHandle": "@SerConnorr",
+      "centsKept": null,
+      "centsKeptLabel": "Holder record not available yet",
+      "callsOnRecord": null,
+      "trustScore": null,
+      "trustStatus": "UNRANKED",
+      "trustNote": "No holder record (cents kept) available.",
+      "integrityScreen": "UNSCREENED",
+      "riskFlags": {
+        "cabalPreScreen": {
+          "label": "Cabal Pre-Screen",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "partial": false,
+          "checks": {
+            "repeatMint": {
+              "tier": "UNSCREENED",
+              "reason": "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked."
+            },
+            "coordinatedTiming": {
+              "tier": "UNSCREENED",
+              "reason": "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run."
+            },
+            "walletCluster": {
+              "tier": "UNSCREENED",
+              "reason": "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+            }
+          },
+          "reasons": [
+            "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked.",
+            "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run.",
+            "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+          ]
+        },
+        "rugRate": {
+          "label": "Rug Rate",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Full call-history outcomes are not populated yet, so the share of called coins that went to zero or were rugged could not be measured."
+          ]
+        },
+        "identity": {
+          "label": "Identity",
+          "kind": "risk flag",
+          "tier": "CLEAR",
+          "reasons": [
+            "Saved profile snapshot (2026-11-12) shows a consistent linked wallet, username, and X handle.",
+            "Longer-term identity history (repeat wallet/handle rotation) is not tracked yet; this reflects one saved snapshot."
+          ]
+        },
+        "disclosure": {
+          "label": "Disclosure",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Call text has not been read yet, so whether this caller states their position when calling could not be checked."
+          ]
+        }
+      },
+      "rank": 6,
+      "topFive": false
+    },
+    {
+      "listRank": 7,
+      "handle": "bestcook",
+      "profileStatus": "SCREENED",
+      "followers": 49029,
+      "xHandle": null,
+      "centsKept": null,
+      "centsKeptLabel": "Holder record not available yet",
+      "callsOnRecord": null,
+      "trustScore": null,
+      "trustStatus": "UNRANKED",
+      "trustNote": "No holder record (cents kept) available.",
+      "integrityScreen": "UNSCREENED",
+      "riskFlags": {
+        "cabalPreScreen": {
+          "label": "Cabal Pre-Screen",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "partial": false,
+          "checks": {
+            "repeatMint": {
+              "tier": "UNSCREENED",
+              "reason": "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked."
+            },
+            "coordinatedTiming": {
+              "tier": "UNSCREENED",
+              "reason": "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run."
+            },
+            "walletCluster": {
+              "tier": "UNSCREENED",
+              "reason": "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+            }
+          },
+          "reasons": [
+            "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked.",
+            "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run.",
+            "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+          ]
+        },
+        "rugRate": {
+          "label": "Rug Rate",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Full call-history outcomes are not populated yet, so the share of called coins that went to zero or were rugged could not be measured."
+          ]
+        },
+        "identity": {
+          "label": "Identity",
+          "kind": "risk flag",
+          "tier": "CLEAR",
+          "reasons": [
+            "Saved profile snapshot (2026-11-12) shows a consistent linked wallet, username, and X handle.",
+            "Longer-term identity history (repeat wallet/handle rotation) is not tracked yet; this reflects one saved snapshot."
+          ]
+        },
+        "disclosure": {
+          "label": "Disclosure",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Call text has not been read yet, so whether this caller states their position when calling could not be checked."
+          ]
+        }
+      },
+      "rank": 7,
+      "topFive": false
+    },
+    {
+      "listRank": 8,
+      "handle": "netvyxe",
+      "profileStatus": "SCREENED",
+      "followers": 39664,
+      "xHandle": "@netvyxe",
+      "centsKept": null,
+      "centsKeptLabel": "Holder record not available yet",
+      "callsOnRecord": null,
+      "trustScore": null,
+      "trustStatus": "UNRANKED",
+      "trustNote": "No holder record (cents kept) available.",
+      "integrityScreen": "UNSCREENED",
+      "riskFlags": {
+        "cabalPreScreen": {
+          "label": "Cabal Pre-Screen",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "partial": false,
+          "checks": {
+            "repeatMint": {
+              "tier": "UNSCREENED",
+              "reason": "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked."
+            },
+            "coordinatedTiming": {
+              "tier": "UNSCREENED",
+              "reason": "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run."
+            },
+            "walletCluster": {
+              "tier": "UNSCREENED",
+              "reason": "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+            }
+          },
+          "reasons": [
+            "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked.",
+            "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run.",
+            "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+          ]
+        },
+        "rugRate": {
+          "label": "Rug Rate",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Full call-history outcomes are not populated yet, so the share of called coins that went to zero or were rugged could not be measured."
+          ]
+        },
+        "identity": {
+          "label": "Identity",
+          "kind": "risk flag",
+          "tier": "CLEAR",
+          "reasons": [
+            "Saved profile snapshot (2026-11-12) shows a consistent linked wallet, username, and X handle.",
+            "Longer-term identity history (repeat wallet/handle rotation) is not tracked yet; this reflects one saved snapshot."
+          ]
+        },
+        "disclosure": {
+          "label": "Disclosure",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Call text has not been read yet, so whether this caller states their position when calling could not be checked."
+          ]
+        }
+      },
+      "rank": 8,
+      "topFive": false
+    },
+    {
+      "listRank": 9,
+      "handle": "hachuping",
+      "profileStatus": "SCREENED",
+      "followers": 52667,
+      "xHandle": "@bujaeyo",
+      "centsKept": null,
+      "centsKeptLabel": "Holder record not available yet",
+      "callsOnRecord": null,
+      "trustScore": null,
+      "trustStatus": "UNRANKED",
+      "trustNote": "No holder record (cents kept) available.",
+      "integrityScreen": "UNSCREENED",
+      "riskFlags": {
+        "cabalPreScreen": {
+          "label": "Cabal Pre-Screen",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "partial": false,
+          "checks": {
+            "repeatMint": {
+              "tier": "UNSCREENED",
+              "reason": "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked."
+            },
+            "coordinatedTiming": {
+              "tier": "UNSCREENED",
+              "reason": "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run."
+            },
+            "walletCluster": {
+              "tier": "UNSCREENED",
+              "reason": "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+            }
+          },
+          "reasons": [
+            "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked.",
+            "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run.",
+            "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+          ]
+        },
+        "rugRate": {
+          "label": "Rug Rate",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Full call-history outcomes are not populated yet, so the share of called coins that went to zero or were rugged could not be measured."
+          ]
+        },
+        "identity": {
+          "label": "Identity",
+          "kind": "risk flag",
+          "tier": "CLEAR",
+          "reasons": [
+            "Saved profile snapshot (2026-11-12) shows a consistent linked wallet, username, and X handle.",
+            "Longer-term identity history (repeat wallet/handle rotation) is not tracked yet; this reflects one saved snapshot."
+          ]
+        },
+        "disclosure": {
+          "label": "Disclosure",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Call text has not been read yet, so whether this caller states their position when calling could not be checked."
+          ]
+        }
+      },
+      "rank": 9,
+      "topFive": false
+    },
+    {
+      "listRank": 10,
+      "handle": "rikz_",
+      "profileStatus": "SCREENED",
+      "followers": 48898,
+      "xHandle": "@kenAbz",
+      "centsKept": null,
+      "centsKeptLabel": "Holder record not available yet",
+      "callsOnRecord": null,
+      "trustScore": null,
+      "trustStatus": "UNRANKED",
+      "trustNote": "No holder record (cents kept) available.",
+      "integrityScreen": "UNSCREENED",
+      "riskFlags": {
+        "cabalPreScreen": {
+          "label": "Cabal Pre-Screen",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "partial": false,
+          "checks": {
+            "repeatMint": {
+              "tier": "UNSCREENED",
+              "reason": "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked."
+            },
+            "coordinatedTiming": {
+              "tier": "UNSCREENED",
+              "reason": "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run."
+            },
+            "walletCluster": {
+              "tier": "UNSCREENED",
+              "reason": "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+            }
+          },
+          "reasons": [
+            "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked.",
+            "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run.",
+            "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+          ]
+        },
+        "rugRate": {
+          "label": "Rug Rate",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Full call-history outcomes are not populated yet, so the share of called coins that went to zero or were rugged could not be measured."
+          ]
+        },
+        "identity": {
+          "label": "Identity",
+          "kind": "risk flag",
+          "tier": "CLEAR",
+          "reasons": [
+            "Saved profile snapshot (2026-11-12) shows a consistent linked wallet, username, and X handle.",
+            "Longer-term identity history (repeat wallet/handle rotation) is not tracked yet; this reflects one saved snapshot."
+          ]
+        },
+        "disclosure": {
+          "label": "Disclosure",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Call text has not been read yet, so whether this caller states their position when calling could not be checked."
+          ]
+        }
+      },
+      "rank": 10,
+      "topFive": false
+    },
+    {
+      "listRank": 11,
+      "handle": "buddhaaaaa",
+      "profileStatus": "SCREENED",
+      "followers": 56731,
+      "xHandle": "@mofo_chad",
+      "centsKept": null,
+      "centsKeptLabel": "Holder record not available yet",
+      "callsOnRecord": null,
+      "trustScore": null,
+      "trustStatus": "UNRANKED",
+      "trustNote": "No holder record (cents kept) available.",
+      "integrityScreen": "UNSCREENED",
+      "riskFlags": {
+        "cabalPreScreen": {
+          "label": "Cabal Pre-Screen",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "partial": true,
+          "checks": {
+            "repeatMint": {
+              "tier": "UNSCREENED",
+              "reason": "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked."
+            },
+            "coordinatedTiming": {
+              "tier": "UNSCREENED",
+              "reason": "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run."
+            },
+            "walletCluster": {
+              "tier": "CLEAR",
+              "reason": "Linked wallet is in the existing cluster map's trader records (seen among top traders on CRAFT) but is not grouped in any flagged wallet cluster."
+            }
+          },
+          "reasons": [
+            "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked.",
+            "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run.",
+            "Linked wallet is in the existing cluster map's trader records (seen among top traders on CRAFT) but is not grouped in any flagged wallet cluster."
+          ]
+        },
+        "rugRate": {
+          "label": "Rug Rate",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Full call-history outcomes are not populated yet, so the share of called coins that went to zero or were rugged could not be measured."
+          ]
+        },
+        "identity": {
+          "label": "Identity",
+          "kind": "risk flag",
+          "tier": "CLEAR",
+          "reasons": [
+            "Saved profile snapshot (2026-11-12) shows a consistent linked wallet, username, and X handle.",
+            "Longer-term identity history (repeat wallet/handle rotation) is not tracked yet; this reflects one saved snapshot."
+          ]
+        },
+        "disclosure": {
+          "label": "Disclosure",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Call text has not been read yet, so whether this caller states their position when calling could not be checked."
+          ]
+        }
+      },
+      "rank": 11,
+      "topFive": false
+    },
+    {
+      "listRank": 12,
+      "handle": "whereslodo01",
+      "profileStatus": "SCREENED",
+      "followers": 59716,
+      "xHandle": "@WheresLodo01",
+      "centsKept": null,
+      "centsKeptLabel": "Holder record not available yet",
+      "callsOnRecord": null,
+      "trustScore": null,
+      "trustStatus": "UNRANKED",
+      "trustNote": "No holder record (cents kept) available.",
+      "integrityScreen": "UNSCREENED",
+      "riskFlags": {
+        "cabalPreScreen": {
+          "label": "Cabal Pre-Screen",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "partial": true,
+          "checks": {
+            "repeatMint": {
+              "tier": "UNSCREENED",
+              "reason": "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked."
+            },
+            "coordinatedTiming": {
+              "tier": "UNSCREENED",
+              "reason": "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run."
+            },
+            "walletCluster": {
+              "tier": "CLEAR",
+              "reason": "Linked wallet is in the existing cluster map's trader records (seen among top traders on ABC) but is not grouped in any flagged wallet cluster."
+            }
+          },
+          "reasons": [
+            "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked.",
+            "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run.",
+            "Linked wallet is in the existing cluster map's trader records (seen among top traders on ABC) but is not grouped in any flagged wallet cluster."
+          ]
+        },
+        "rugRate": {
+          "label": "Rug Rate",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Full call-history outcomes are not populated yet, so the share of called coins that went to zero or were rugged could not be measured."
+          ]
+        },
+        "identity": {
+          "label": "Identity",
+          "kind": "risk flag",
+          "tier": "CLEAR",
+          "reasons": [
+            "Saved profile snapshot (2026-11-12) shows a consistent linked wallet, username, and X handle.",
+            "Longer-term identity history (repeat wallet/handle rotation) is not tracked yet; this reflects one saved snapshot."
+          ]
+        },
+        "disclosure": {
+          "label": "Disclosure",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Call text has not been read yet, so whether this caller states their position when calling could not be checked."
+          ]
+        }
+      },
+      "rank": 12,
+      "topFive": false
+    },
+    {
+      "listRank": 13,
+      "handle": "cryptogodfather",
+      "profileStatus": "SCREENED",
+      "followers": 45149,
+      "xHandle": "@CosmoCapy",
+      "centsKept": null,
+      "centsKeptLabel": "Holder record not available yet",
+      "callsOnRecord": null,
+      "trustScore": null,
+      "trustStatus": "UNRANKED",
+      "trustNote": "No holder record (cents kept) available.",
+      "integrityScreen": "UNSCREENED",
+      "riskFlags": {
+        "cabalPreScreen": {
+          "label": "Cabal Pre-Screen",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "partial": false,
+          "checks": {
+            "repeatMint": {
+              "tier": "UNSCREENED",
+              "reason": "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked."
+            },
+            "coordinatedTiming": {
+              "tier": "UNSCREENED",
+              "reason": "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run."
+            },
+            "walletCluster": {
+              "tier": "UNSCREENED",
+              "reason": "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+            }
+          },
+          "reasons": [
+            "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked.",
+            "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run.",
+            "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+          ]
+        },
+        "rugRate": {
+          "label": "Rug Rate",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Full call-history outcomes are not populated yet, so the share of called coins that went to zero or were rugged could not be measured."
+          ]
+        },
+        "identity": {
+          "label": "Identity",
+          "kind": "risk flag",
+          "tier": "CLEAR",
+          "reasons": [
+            "Saved profile snapshot (2026-11-12) shows a consistent linked wallet, username, and X handle.",
+            "Longer-term identity history (repeat wallet/handle rotation) is not tracked yet; this reflects one saved snapshot."
+          ]
+        },
+        "disclosure": {
+          "label": "Disclosure",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Call text has not been read yet, so whether this caller states their position when calling could not be checked."
+          ]
+        }
+      },
+      "rank": 13,
+      "topFive": false
+    },
+    {
+      "listRank": 14,
+      "handle": "PascaI",
+      "profileStatus": "SCREENED",
+      "followers": 30096,
+      "xHandle": "@pscldev_pf",
+      "centsKept": null,
+      "centsKeptLabel": "Holder record not available yet",
+      "callsOnRecord": null,
+      "trustScore": null,
+      "trustStatus": "UNRANKED",
+      "trustNote": "No holder record (cents kept) available.",
+      "integrityScreen": "UNSCREENED",
+      "riskFlags": {
+        "cabalPreScreen": {
+          "label": "Cabal Pre-Screen",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "partial": false,
+          "checks": {
+            "repeatMint": {
+              "tier": "UNSCREENED",
+              "reason": "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked."
+            },
+            "coordinatedTiming": {
+              "tier": "UNSCREENED",
+              "reason": "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run."
+            },
+            "walletCluster": {
+              "tier": "UNSCREENED",
+              "reason": "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+            }
+          },
+          "reasons": [
+            "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked.",
+            "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run.",
+            "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+          ]
+        },
+        "rugRate": {
+          "label": "Rug Rate",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Full call-history outcomes are not populated yet, so the share of called coins that went to zero or were rugged could not be measured."
+          ]
+        },
+        "identity": {
+          "label": "Identity",
+          "kind": "risk flag",
+          "tier": "CLEAR",
+          "reasons": [
+            "Saved profile snapshot (2026-11-12) shows a consistent linked wallet, username, and X handle.",
+            "Longer-term identity history (repeat wallet/handle rotation) is not tracked yet; this reflects one saved snapshot."
+          ]
+        },
+        "disclosure": {
+          "label": "Disclosure",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Call text has not been read yet, so whether this caller states their position when calling could not be checked."
+          ]
+        }
+      },
+      "rank": 14,
+      "topFive": false
+    },
+    {
+      "listRank": 15,
+      "handle": "chriskogias",
+      "profileStatus": "SCREENED",
+      "followers": 54246,
+      "xHandle": "@ChrisKogias",
+      "centsKept": null,
+      "centsKeptLabel": "Holder record not available yet",
+      "callsOnRecord": null,
+      "trustScore": null,
+      "trustStatus": "UNRANKED",
+      "trustNote": "No holder record (cents kept) available.",
+      "integrityScreen": "UNSCREENED",
+      "riskFlags": {
+        "cabalPreScreen": {
+          "label": "Cabal Pre-Screen",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "partial": false,
+          "checks": {
+            "repeatMint": {
+              "tier": "UNSCREENED",
+              "reason": "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked."
+            },
+            "coordinatedTiming": {
+              "tier": "UNSCREENED",
+              "reason": "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run."
+            },
+            "walletCluster": {
+              "tier": "UNSCREENED",
+              "reason": "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+            }
+          },
+          "reasons": [
+            "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked.",
+            "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run.",
+            "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+          ]
+        },
+        "rugRate": {
+          "label": "Rug Rate",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Full call-history outcomes are not populated yet, so the share of called coins that went to zero or were rugged could not be measured."
+          ]
+        },
+        "identity": {
+          "label": "Identity",
+          "kind": "risk flag",
+          "tier": "CLEAR",
+          "reasons": [
+            "Saved profile snapshot (2026-11-12) shows a consistent linked wallet, username, and X handle.",
+            "Longer-term identity history (repeat wallet/handle rotation) is not tracked yet; this reflects one saved snapshot."
+          ]
+        },
+        "disclosure": {
+          "label": "Disclosure",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Call text has not been read yet, so whether this caller states their position when calling could not be checked."
+          ]
+        }
+      },
+      "rank": 15,
+      "topFive": false
+    },
+    {
+      "listRank": 16,
+      "handle": "mrblankface",
+      "profileStatus": "SCREENED",
+      "followers": 29257,
+      "xHandle": "@imblankface",
+      "centsKept": null,
+      "centsKeptLabel": "Holder record not available yet",
+      "callsOnRecord": null,
+      "trustScore": null,
+      "trustStatus": "UNRANKED",
+      "trustNote": "No holder record (cents kept) available.",
+      "integrityScreen": "UNSCREENED",
+      "riskFlags": {
+        "cabalPreScreen": {
+          "label": "Cabal Pre-Screen",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "partial": false,
+          "checks": {
+            "repeatMint": {
+              "tier": "UNSCREENED",
+              "reason": "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked."
+            },
+            "coordinatedTiming": {
+              "tier": "UNSCREENED",
+              "reason": "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run."
+            },
+            "walletCluster": {
+              "tier": "UNSCREENED",
+              "reason": "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+            }
+          },
+          "reasons": [
+            "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked.",
+            "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run.",
+            "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+          ]
+        },
+        "rugRate": {
+          "label": "Rug Rate",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Full call-history outcomes are not populated yet, so the share of called coins that went to zero or were rugged could not be measured."
+          ]
+        },
+        "identity": {
+          "label": "Identity",
+          "kind": "risk flag",
+          "tier": "CLEAR",
+          "reasons": [
+            "Saved profile snapshot (2026-11-12) shows a consistent linked wallet, username, and X handle.",
+            "Longer-term identity history (repeat wallet/handle rotation) is not tracked yet; this reflects one saved snapshot."
+          ]
+        },
+        "disclosure": {
+          "label": "Disclosure",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Call text has not been read yet, so whether this caller states their position when calling could not be checked."
+          ]
+        }
+      },
+      "rank": 16,
+      "topFive": false
+    },
+    {
+      "listRank": 17,
+      "handle": "ferre",
+      "profileStatus": "SCREENED",
+      "followers": 64555,
+      "xHandle": "@FerreWeb3",
+      "centsKept": null,
+      "centsKeptLabel": "Holder record not available yet",
+      "callsOnRecord": null,
+      "trustScore": null,
+      "trustStatus": "UNRANKED",
+      "trustNote": "No holder record (cents kept) available.",
+      "integrityScreen": "UNSCREENED",
+      "riskFlags": {
+        "cabalPreScreen": {
+          "label": "Cabal Pre-Screen",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "partial": false,
+          "checks": {
+            "repeatMint": {
+              "tier": "UNSCREENED",
+              "reason": "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked."
+            },
+            "coordinatedTiming": {
+              "tier": "UNSCREENED",
+              "reason": "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run."
+            },
+            "walletCluster": {
+              "tier": "UNSCREENED",
+              "reason": "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+            }
+          },
+          "reasons": [
+            "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked.",
+            "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run.",
+            "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+          ]
+        },
+        "rugRate": {
+          "label": "Rug Rate",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Full call-history outcomes are not populated yet, so the share of called coins that went to zero or were rugged could not be measured."
+          ]
+        },
+        "identity": {
+          "label": "Identity",
+          "kind": "risk flag",
+          "tier": "CLEAR",
+          "reasons": [
+            "Saved profile snapshot (2026-11-12) shows a consistent linked wallet, username, and X handle.",
+            "Longer-term identity history (repeat wallet/handle rotation) is not tracked yet; this reflects one saved snapshot."
+          ]
+        },
+        "disclosure": {
+          "label": "Disclosure",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Call text has not been read yet, so whether this caller states their position when calling could not be checked."
+          ]
+        }
+      },
+      "rank": 17,
+      "topFive": false
+    },
+    {
+      "listRank": 18,
+      "handle": "y22",
+      "profileStatus": "SCREENED",
+      "followers": 59195,
+      "xHandle": "@real_y22",
+      "centsKept": null,
+      "centsKeptLabel": "Holder record not available yet",
+      "callsOnRecord": null,
+      "trustScore": null,
+      "trustStatus": "UNRANKED",
+      "trustNote": "No holder record (cents kept) available.",
+      "integrityScreen": "UNSCREENED",
+      "riskFlags": {
+        "cabalPreScreen": {
+          "label": "Cabal Pre-Screen",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "partial": false,
+          "checks": {
+            "repeatMint": {
+              "tier": "UNSCREENED",
+              "reason": "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked."
+            },
+            "coordinatedTiming": {
+              "tier": "UNSCREENED",
+              "reason": "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run."
+            },
+            "walletCluster": {
+              "tier": "UNSCREENED",
+              "reason": "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+            }
+          },
+          "reasons": [
+            "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked.",
+            "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run.",
+            "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+          ]
+        },
+        "rugRate": {
+          "label": "Rug Rate",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Full call-history outcomes are not populated yet, so the share of called coins that went to zero or were rugged could not be measured."
+          ]
+        },
+        "identity": {
+          "label": "Identity",
+          "kind": "risk flag",
+          "tier": "CLEAR",
+          "reasons": [
+            "Saved profile snapshot (2026-11-12) shows a consistent linked wallet, username, and X handle.",
+            "Longer-term identity history (repeat wallet/handle rotation) is not tracked yet; this reflects one saved snapshot."
+          ]
+        },
+        "disclosure": {
+          "label": "Disclosure",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Call text has not been read yet, so whether this caller states their position when calling could not be checked."
+          ]
+        }
+      },
+      "rank": 18,
+      "topFive": false
+    },
+    {
+      "listRank": 19,
+      "handle": "TheMisterTurtle",
+      "profileStatus": "SCREENED",
+      "followers": 74842,
+      "xHandle": "@TheMisterTurtle",
+      "centsKept": null,
+      "centsKeptLabel": "Holder record not available yet",
+      "callsOnRecord": null,
+      "trustScore": null,
+      "trustStatus": "UNRANKED",
+      "trustNote": "No holder record (cents kept) available.",
+      "integrityScreen": "UNSCREENED",
+      "riskFlags": {
+        "cabalPreScreen": {
+          "label": "Cabal Pre-Screen",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "partial": true,
+          "checks": {
+            "repeatMint": {
+              "tier": "UNSCREENED",
+              "reason": "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked."
+            },
+            "coordinatedTiming": {
+              "tier": "UNSCREENED",
+              "reason": "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run."
+            },
+            "walletCluster": {
+              "tier": "CLEAR",
+              "reason": "Linked wallet is in the existing cluster map's trader records (seen among top traders on HOTLINE) but is not grouped in any flagged wallet cluster."
+            }
+          },
+          "reasons": [
+            "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked.",
+            "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run.",
+            "Linked wallet is in the existing cluster map's trader records (seen among top traders on HOTLINE) but is not grouped in any flagged wallet cluster."
+          ]
+        },
+        "rugRate": {
+          "label": "Rug Rate",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Full call-history outcomes are not populated yet, so the share of called coins that went to zero or were rugged could not be measured."
+          ]
+        },
+        "identity": {
+          "label": "Identity",
+          "kind": "risk flag",
+          "tier": "CLEAR",
+          "reasons": [
+            "Saved profile snapshot (2026-11-12) shows a consistent linked wallet, username, and X handle.",
+            "Longer-term identity history (repeat wallet/handle rotation) is not tracked yet; this reflects one saved snapshot."
+          ]
+        },
+        "disclosure": {
+          "label": "Disclosure",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Call text has not been read yet, so whether this caller states their position when calling could not be checked."
+          ]
+        }
+      },
+      "rank": 19,
+      "topFive": false
+    },
+    {
+      "listRank": 20,
+      "handle": "cwuhn4",
+      "profileStatus": "SCREENED",
+      "followers": 53121,
+      "xHandle": "@cwuhn4",
+      "centsKept": null,
+      "centsKeptLabel": "Holder record not available yet",
+      "callsOnRecord": null,
+      "trustScore": null,
+      "trustStatus": "UNRANKED",
+      "trustNote": "No holder record (cents kept) available.",
+      "integrityScreen": "UNSCREENED",
+      "riskFlags": {
+        "cabalPreScreen": {
+          "label": "Cabal Pre-Screen",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "partial": false,
+          "checks": {
+            "repeatMint": {
+              "tier": "UNSCREENED",
+              "reason": "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked."
+            },
+            "coordinatedTiming": {
+              "tier": "UNSCREENED",
+              "reason": "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run."
+            },
+            "walletCluster": {
+              "tier": "UNSCREENED",
+              "reason": "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+            }
+          },
+          "reasons": [
+            "Recent call history not available yet (pump.fun callout feed not populated), so repeat-mint clustering could not be checked.",
+            "Timestamped call history across KOLs not available yet, so coordinated-timing checks could not run.",
+            "Linked wallet does not appear in the current cluster-map snapshot, so overlap is not established either way."
+          ]
+        },
+        "rugRate": {
+          "label": "Rug Rate",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Full call-history outcomes are not populated yet, so the share of called coins that went to zero or were rugged could not be measured."
+          ]
+        },
+        "identity": {
+          "label": "Identity",
+          "kind": "risk flag",
+          "tier": "CLEAR",
+          "reasons": [
+            "Saved profile snapshot (2026-11-12) shows a consistent linked wallet, username, and X handle.",
+            "Longer-term identity history (repeat wallet/handle rotation) is not tracked yet; this reflects one saved snapshot."
+          ]
+        },
+        "disclosure": {
+          "label": "Disclosure",
+          "kind": "risk flag",
+          "tier": "UNSCREENED",
+          "observed": null,
+          "reasons": [
+            "Call text has not been read yet, so whether this caller states their position when calling could not be checked."
+          ]
+        }
+      },
+      "rank": 20,
+      "topFive": false
+    }
+  ],
+  "liveTokens": [
+    {
+      "symbol": "CLANKER",
+      "name": "Clanker Memes",
+      "mint": "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump",
+      "dex": "pumpswap",
+      "liquidityUsd": 55546.86,
+      "marketCapUsd": 191050,
+      "priceChange24h": 140,
+      "socials": [
+        "twitter"
+      ],
+      "url": "https://dexscreener.com/solana/g67iqh2mqfcjw8arqid1rwed2or4wtkh4cqwc94qpump"
+    },
+    {
+      "symbol": "tism",
+      "name": "tism",
+      "mint": "292DwoPq5nSFcMHmSQQ1gnUTtXaCvkxaeUjpepu4pump",
+      "dex": "pumpswap",
+      "liquidityUsd": 1730.37,
+      "marketCapUsd": 1844,
+      "priceChange24h": -92.44,
+      "socials": [
+        "twitter"
+      ],
+      "url": "https://dexscreener.com/solana/292dwopq5nsfcmhmsqq1gnuttxacvkxaeujpepu4pump"
+    },
+    {
+      "symbol": "DAUNTLESS",
+      "name": "Dauntless",
+      "mint": "EjHFefFvbHHt8Fzq4DnTtMLQeXCWCkybkVS5m6DWUKYa",
+      "dex": "raydium",
+      "liquidityUsd": 16147.37,
+      "marketCapUsd": 46434,
+      "priceChange24h": -19.65,
+      "socials": [
+        "twitter"
+      ],
+      "url": "https://dexscreener.com/solana/ejhfeffvbhht8fzq4dnttmlqexcwckybkvs5m6dwukya"
+    },
+    {
+      "symbol": "THUMB",
+      "name": "Thumbstake",
+      "mint": "7gF4K8AyuHpUHXtUGaDsfTZtHtn4DciUeMkvJqm2pump",
+      "dex": "pumpfun",
+      "liquidityUsd": null,
+      "marketCapUsd": 4545.18,
+      "priceChange24h": 164,
+      "socials": [
+        "twitter"
+      ],
+      "url": "https://dexscreener.com/solana/7gf4k8ayuhpuhxtugadsftzthtn4dciuemkvjqm2pump"
+    },
+    {
+      "symbol": "KURO",
+      "name": "Kuro Inu",
+      "mint": "31EYrGk4m5HXz3kP3giMr5JJrgUgzyEahJjhZkLopump",
+      "dex": "pumpfun",
+      "liquidityUsd": null,
+      "marketCapUsd": 14704.04,
+      "priceChange24h": 703,
+      "socials": [
+        "twitter",
+        "telegram"
+      ],
+      "url": "https://dexscreener.com/solana/31eyrgk4m5hxz3kp3gimr5jjrgugzyeahjjhzklopump"
+    },
+    {
+      "symbol": "FINE",
+      "name": "This is fine",
+      "mint": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH",
+      "dex": "pumpswap",
+      "liquidityUsd": 55972.38,
+      "marketCapUsd": 742958,
+      "priceChange24h": 30.03,
+      "socials": [
+        "twitter"
+      ],
+      "url": "https://dexscreener.com/solana/2cza996zn3kgdrdfjvfnm7wzsv212ggsp8m5ptsrtxfh"
+    },
+    {
+      "symbol": "CHEPE",
+      "name": "Chepe",
+      "mint": "7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump",
+      "dex": "pumpswap",
+      "liquidityUsd": 12159.26,
+      "marketCapUsd": 36883,
+      "priceChange24h": 60.19,
+      "socials": [
+        "twitter"
+      ],
+      "url": "https://dexscreener.com/solana/7nuo73wknegusvbgwwhw7imz1saljvfls81cvy8tpump"
+    },
+    {
+      "symbol": "RTM",
+      "name": "Return To Memes",
+      "mint": "QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump",
+      "dex": "pumpswap",
+      "liquidityUsd": 2481.8,
+      "marketCapUsd": 2654,
+      "priceChange24h": -87.85,
+      "socials": [
+        "twitter"
+      ],
+      "url": "https://dexscreener.com/solana/qsrnkweesf4xecbc5hmooynckjhhi2hkbdcwmrxpump"
+    },
+    {
+      "symbol": "Ah-Dai",
+      "name": "Ah-Dai",
+      "mint": "Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump",
+      "dex": "pumpswap",
+      "liquidityUsd": 2963.14,
+      "marketCapUsd": 3497,
+      "priceChange24h": -84.85,
+      "socials": [
+        "twitter"
+      ],
+      "url": "https://dexscreener.com/solana/ck9gn2bvmaxuhyo7txfspyt6yqw7cej1xbt1e6wfpump"
+    },
+    {
+      "symbol": "ROBMAS",
+      "name": "Robmas",
+      "mint": "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump",
+      "dex": "pumpswap",
+      "liquidityUsd": 16332.83,
+      "marketCapUsd": 70923,
+      "priceChange24h": 198,
+      "socials": [
+        "twitter",
+        "telegram"
+      ],
+      "url": "https://dexscreener.com/solana/j4qucfx6siuelvzzgdhdu5ahcjkchglw7yecfsihpump"
+    },
+    {
+      "symbol": "Polsia",
+      "name": "Polsia",
+      "mint": "623uFCzV2Lj7ABr185cwVpPKjd9j67rBS3NqtTYXpump",
+      "dex": "pumpswap",
+      "liquidityUsd": 3067.16,
+      "marketCapUsd": 3977,
+      "priceChange24h": -83.05,
+      "socials": [
+        "twitter"
+      ],
+      "url": "https://dexscreener.com/solana/623ufczv2lj7abr185cwvppkjd9j67rbs3nqttyxpump"
+    },
+    {
+      "symbol": "three",
+      "name": "three.ws",
+      "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+      "dex": "pumpswap",
+      "liquidityUsd": 97969.13,
+      "marketCapUsd": 346949,
+      "priceChange24h": 2.96,
+      "socials": [
+        "twitter"
+      ],
+      "url": "https://dexscreener.com/solana/fembdox7r1psc4gecvjdsbnbza3bfztcydcatjvjpump"
+    }
+  ],
+  "pumpLive": [
+    {
+      "symbol": "YNOT",
+      "name": "CRYPTO RAP LIVE",
+      "mint": "2MsXjGge1F9GY2uHXaKZijreBi2zeg4ib7fjpTuKpump",
+      "marketCapUsd": 8215.010102757597,
+      "liquidityUsd": 3278.8634815706396,
+      "twitter": "https://x.com/cryptorapcalls"
+    },
+    {
+      "symbol": "TRD",
+      "name": "The Roblox Dev",
+      "mint": "Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump",
+      "marketCapUsd": 87570.11148861912,
+      "liquidityUsd": 10232.91274268858,
+      "twitter": "https://x.com/RobloxDevSOLANA/status/2134038194706374967?s=20"
+    },
+    {
+      "symbol": "WoW",
+      "name": "WoW Token",
+      "mint": "4UFB75WYNpaspq9kMDVjJYsJcKFyMmjXxGY5PmTApump",
+      "marketCapUsd": 4945.432899539347,
+      "liquidityUsd": 1299.30303176072,
+      "twitter": null
+    },
+    {
+      "symbol": "Matrioshka",
+      "name": "Matrioshka Brain",
+      "mint": "9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump",
+      "marketCapUsd": 147735.8948429116,
+      "liquidityUsd": 14590.39463351352,
+      "twitter": "https://x.com/MageArez/status/2133026181721071645?s=20"
+    },
+    {
+      "symbol": "ROBMAS",
+      "name": "Robmas",
+      "mint": "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump",
+      "marketCapUsd": 69347.5238730439,
+      "liquidityUsd": 8734.863909637881,
+      "twitter": "https://x.com/PumpFun711/status/2133687590570111337"
+    },
+    {
+      "symbol": "PARTY",
+      "name": "Afterparty",
+      "mint": "5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump",
+      "marketCapUsd": 66937.91115233288,
+      "liquidityUsd": 9297.150830685376,
+      "twitter": "https://x.com/afterpartyworld"
+    },
+    {
+      "symbol": "SLTY",
+      "name": "Sloty",
+      "mint": "84YPVYZNgKvp5cKTLZK2nZPoptGQXQuvKkdqzXnHpump",
+      "marketCapUsd": 20498.308619001615,
+      "liquidityUsd": 4693.188787814345,
+      "twitter": "https://x.com/slotyfun"
+    },
+    {
+      "symbol": "QRAT",
+      "name": "Quantum Immortal Rat",
+      "mint": "3tnu38UxLbdz5y9sZrBeWTSDZYMRqDjpfkucV4VPpump",
+      "marketCapUsd": 9899.103583168277,
+      "liquidityUsd": 2557.8443247354603,
+      "twitter": "https://x.com/immortal_qrat"
+    },
+    {
+      "symbol": "STUCK",
+      "name": "Stuck to 5M",
+      "mint": "E3jahqz3Gk3Tc5wzwjzNxGUw2Rs3ZyVkXLwaCtsepump",
+      "marketCapUsd": 9435.487736693345,
+      "liquidityUsd": 3188.794404165531,
+      "twitter": "https://x.com/_thekonrad"
+    },
+    {
+      "symbol": "GOAT",
+      "name": "YEAR OF THE GOAT",
+      "mint": "EN6MYXiMi8XiCJNAaCuYcNGskLPMYZo9j4ZA6BB6pump",
+      "marketCapUsd": 3707.5507032756996,
+      "liquidityUsd": 892.3700650366801,
+      "twitter": "https://x.com/RaptorRem14/status/2134038768990703791"
+    },
+    {
+      "symbol": "FROSTY",
+      "name": "Frosty The Blowman",
+      "mint": "dyV8ChuvP7cAdv3DtjLuXKFQsV4WwRyYag7jFvxpump",
+      "marketCapUsd": 2087.4101940703445,
+      "liquidityUsd": 230.89206793125,
+      "twitter": "https://x.com/lyndseydotw/status/1984452853319053776?s=20"
+    },
+    {
+      "symbol": "SANTABOT",
+      "name": "SantaBot",
+      "mint": "4dBwZRpuKRVJK8yaFyX9bKwhpy7MWw9mW7gvXSAEpump",
+      "marketCapUsd": 1909.4685854012598,
+      "liquidityUsd": 151.27760195238,
+      "twitter": "https://x.com/santabotsol/status/2134059823570223215"
+    }
+  ]
+}

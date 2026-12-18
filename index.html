@@ -1,1 +1,243 @@
-The full HTML is too long for this demo, but in real run it would be the complete 24KB file from artifacts/index.html with all KOL data, gating, Matrix canvas, mobile flex layout, top 5 pink fluorescent, 3 free looks.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KOL CONFIDENTIAL // Provisional Terminal</title>
+<style>
+  :root { --green:#00ff66; --dim:#00b347; --pink:#ff2bd6; --pinkglow:rgba(255,43,214,.75); --bg:#000; --amber:#ffcc33; --red:#ff4d6d; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; padding:0; background:var(--bg); color:var(--green); font-family:"Courier New", ui-monospace, Menlo, monospace; }
+  #matrix { position:fixed; inset:0; width:100vw; height:100vh; z-index:0; opacity:.35; }
+  .wrap { position:relative; z-index:1; max-width:1180px; margin:0 auto; padding:16px 12px 48px; }
+  header { display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; border:1px solid var(--dim); padding:12px; background:rgba(0,10,0,.82); }
+  h1 { margin:0; font-size:clamp(20px,4vw,34px); letter-spacing:3px; text-shadow:0 0 8px var(--green); }
+  .badge { display:inline-block; border:1px solid var(--amber); color:var(--amber); padding:2px 8px; font-size:12px; letter-spacing:2px; font-weight:bold; }
+  .disclaimer { margin:10px 0; padding:8px 12px; border-left:3px solid var(--pink); background:rgba(20,0,16,.8); color:#ffd6f6; font-size:13px; }
+  .toolbar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin:10px 0; font-size:13px; }
+  button { font-family:inherit; cursor:pointer; }
+  .btn { background:#000; color:var(--green); border:1px solid var(--green); padding:6px 12px; }
+  .btn:hover { background:#002b10; }
+  .note { font-size:12px; color:var(--dim); }
+  .board { display:flex; flex-direction:column; gap:8px; }
+  .row { display:flex; flex-wrap:wrap; gap:10px; align-items:center; border:1px solid #0a4d22; background:rgba(0,8,0,.86); padding:10px; }
+  .row.top5 { border:2px solid var(--pink); box-shadow:0 0 12px var(--pinkglow), inset 0 0 10px rgba(255,43,214,.25); }
+  .row.top5 .rank, .row.top5 .handle { color:var(--pink); text-shadow:0 0 8px var(--pinkglow); }
+  .rank { width:44px; font-size:22px; font-weight:bold; }
+  .who { flex:1 1 170px; min-width:150px; }
+  .handle { font-size:17px; font-weight:bold; }
+  .sub { font-size:11px; color:var(--dim); }
+  .metric { flex:0 0 auto; min-width:96px; font-size:12px; }
+  .metric b { display:block; font-size:16px; }
+  .flags { display:flex; flex-wrap:wrap; gap:5px; flex:2 1 300px; }
+  .flag { font-size:11px; border:1px solid #0a4d22; padding:3px 6px; white-space:nowrap; }
+  .flag .t { font-weight:bold; }
+  .t-CLEAR { color:var(--green); border-color:var(--green); }
+  .t-WATCH { color:var(--amber); border-color:var(--amber); }
+  .t-ELEVATED_RISK { color:var(--red); border-color:var(--red); }
+  .t-UNSCREENED { color:#8aa; border-color:#456; }
+  .file { background:#000; color:var(--pink); border:1px solid var(--pink); padding:6px 10px; box-shadow:0 0 6px rgba(255,43,214,.5); font-size:12px; }
+  .file:hover { background:#2a0022; }
+  .overlay { position:fixed; inset:0; background:rgba(0,0,0,.82); z-index:5; display:none; align-items:center; justify-content:center; padding:12px; }
+  .overlay.open { display:flex; }
+  .modal { width:min(680px,100%); max-height:90vh; overflow:auto; background:#000; border:2px solid var(--pink); box-shadow:0 0 20px var(--pinkglow); padding:16px; }
+  .modal h2 { margin:0 0 6px; color:var(--pink); letter-spacing:2px; }
+  .modal h3 { margin:14px 0 4px; font-size:14px; }
+  .modal ul { margin:4px 0 0 18px; padding:0; font-size:13px; }
+  .close { float:right; }
+  .gate { text-align:center; }
+  .live { margin-top:22px; border:1px solid #0a4d22; background:rgba(0,8,0,.86); padding:10px; }
+  .live h2 { font-size:15px; margin:0 0 8px; letter-spacing:2px; }
+  .tokens { display:flex; flex-wrap:wrap; gap:6px; }
+  .tok { border:1px solid #0a4d22; padding:4px 7px; font-size:11px; }
+  footer { margin-top:18px; font-size:11px; color:var(--dim); }
+  @media (max-width:640px) { .row { flex-direction:column; align-items:stretch; } .rank { width:auto; } .metric { min-width:0; } }
+</style>
+</head>
+<body>
+<canvas id="matrix" aria-hidden="true"></canvas>
+<div class="wrap">
+  <header>
+    <h1>KOL CONFIDENTIAL</h1>
+    <div><span class="badge" id="provBadge">PROVISIONAL</span> <span class="note">pump.fun caller trust terminal</span></div>
+  </header>
+  <div class="disclaimer">Automated risk flags for consumer protection — not accusations and not trading signals.</div>
+  <div class="toolbar">
+    <span>Last updated: <b id="updated">—</b></span>
+    <button class="btn" id="refreshBtn" type="button">⟳ REFRESH</button>
+    <span class="note" id="looksLeft"></span>
+    <span class="note" id="status"></span>
+  </div>
+  <p class="note" id="rankingNote"></p>
+  <div class="board" id="board" aria-live="polite"></div>
+
+  <section class="live">
+    <h2>LIVE SOLANA TOKEN TAPE <span class="note">(DexScreener public feed — market context only)</span></h2>
+    <div class="tokens" id="tokens"><span class="note">loading…</span></div>
+  </section>
+  <footer>Top 5 highlighted in pink. Risk-flag badges: Cabal Pre-Screen · Rug Rate · Identity · Disclosure. UNSCREENED means the data needed for that check is not available yet — it is not a clean bill of health.</footer>
+</div>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true">
+  <div class="modal" id="modal"></div>
+</div>
+
+<script>
+(function () {
+  // Matrix rain
+  var c = document.getElementById('matrix'), ctx = c.getContext('2d');
+  var cols, drops, fs = 16;
+  function size() { c.width = innerWidth; c.height = innerHeight; cols = Math.floor(c.width / fs); drops = Array(cols).fill(1); }
+  size(); addEventListener('resize', size);
+  var chars = 'アカサタナハマヤラワ0123456789KOL$Z';
+  setInterval(function () {
+    ctx.fillStyle = 'rgba(0,0,0,0.08)'; ctx.fillRect(0, 0, c.width, c.height);
+    ctx.fillStyle = '#00ff66'; ctx.font = fs + 'px monospace';
+    for (var i = 0; i < drops.length; i++) {
+      ctx.fillText(chars[Math.floor(Math.random() * chars.length)], i * fs, drops[i] * fs);
+      if (drops[i] * fs > c.height && Math.random() > 0.975) drops[i] = 0;
+      drops[i]++;
+    }
+  }, 55);
+
+  var FREE_LOOKS = 3, LOOKS_KEY = 'kc_conf_looks_v1';
+  var board = null;
+  var FLAG_ORDER = [['cabalPreScreen', 'Cabal Pre-Screen'], ['rugRate', 'Rug Rate'], ['identity', 'Identity'], ['disclosure', 'Disclosure']];
+
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (m) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]; }); }
+  function looks() { try { return JSON.parse(localStorage.getItem(LOOKS_KEY) || '[]'); } catch (e) { return []; } }
+  function saveLooks(a) { try { localStorage.setItem(LOOKS_KEY, JSON.stringify(a)); } catch (e) {} }
+  function updateLooks() {
+    var n = looks().length;
+    document.getElementById('looksLeft').textContent = 'Confidential File looks used: ' + Math.min(n, FREE_LOOKS) + '/' + FREE_LOOKS;
+  }
+  function fmtET(iso) {
+    try { return new Intl.DateTimeFormat('en-US', { timeZone: 'America/Detroit', dateStyle: 'medium', timeStyle: 'short' }).format(new Date(iso)) + ' ET'; }
+    catch (e) { return iso; }
+  }
+  function tierText(t) { return String(t || 'UNSCREENED').replace('_', ' '); }
+
+  function flagBadge(key, name, f) {
+    var t = (f && f.tier) || 'UNSCREENED';
+    return '<span class="flag t-' + esc(t) + '" title="' + esc(name) + ' risk flag">' + esc(name) + ': <span class="t">' + esc(tierText(t)) + (f && f.partial ? '*' : '') + '</span></span>';
+  }
+
+  function render(b) {
+    board = b;
+    document.getElementById('provBadge').textContent = b.label || 'PROVISIONAL';
+    document.getElementById('updated').textContent = b.generatedAt ? fmtET(b.generatedAt) : (b.generatedAtET || '—');
+    document.getElementById('rankingNote').textContent = b.rankingNote || '';
+    var html = (b.rows || []).slice(0, 20).map(function (r) {
+      var flags = FLAG_ORDER.map(function (p) { return flagBadge(p[0], p[1], r.riskFlags && r.riskFlags[p[0]]); }).join('');
+      var cents = r.centsKept == null ? '<span class="note">n/a</span>' : esc(Math.round(r.centsKept * 100) + '¢');
+      var trust = r.trustScore == null ? '<span class="note">' + esc(r.trustStatus || 'UNRANKED') + '</span>' : esc(r.trustScore);
+      return '<div class="row' + (r.topFive ? ' top5' : '') + '">' +
+        '<div class="rank">#' + esc(r.rank) + '</div>' +
+        '<div class="who"><div class="handle">' + esc(r.handle) + '</div><div class="sub">' + esc(r.xHandle || '') + (r.followers != null ? ' · ' + esc(r.followers.toLocaleString()) + ' followers' : '') + '</div></div>' +
+        '<div class="metric">Cents kept<b>' + cents + '</b><span class="note">' + esc(r.centsKept == null ? 'holder record pending' : '') + '</span></div>' +
+        '<div class="metric">Trust Score<b>' + trust + '</b></div>' +
+        '<div class="flags">' + flags + '</div>' +
+        '<button class="file" type="button" data-rank="' + esc(r.rank) + '">Confidential File</button>' +
+        '</div>';
+    }).join('');
+    document.getElementById('board').innerHTML = html || '<p class="note">No rows.</p>';
+    renderTokens(b.liveTokens || []);
+    updateLooks();
+  }
+
+  function fmtUsd(v) { return v == null ? 'n/a' : '$' + Math.round(v).toLocaleString(); }
+  function renderTokens(list) {
+    var el = document.getElementById('tokens');
+    if (!list.length) { el.innerHTML = '<span class="note">Live token tape unavailable.</span>'; return; }
+    el.innerHTML = list.map(function (t) {
+      var label = t.symbol || (t.mint ? t.mint.slice(0, 6) + '…' : '?');
+      var inner = esc(label) + ' · liq ' + fmtUsd(t.liquidityUsd) + ' · mcap ' + fmtUsd(t.marketCapUsd) + (t.priceChange24h != null ? ' · 24h ' + esc(t.priceChange24h) + '%' : '');
+      return '<span class="tok">' + (t.url ? '<a style="color:inherit" target="_blank" rel="noopener" href="' + esc(t.url) + '">' + inner + '</a>' : inner) + '</span>';
+    }).join('');
+  }
+
+  function openModal(html) { document.getElementById('modal').innerHTML = html; document.getElementById('overlay').classList.add('open'); }
+  function closeModal() { document.getElementById('overlay').classList.remove('open'); }
+  document.getElementById('overlay').addEventListener('click', function (e) { if (e.target.id === 'overlay' || e.target.classList.contains('close')) closeModal(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeModal(); });
+
+  function gatePanel() {
+    openModal('<button class="file close" type="button">Close</button><div class="gate"><h2>ACCESS GATE</h2><p>You have used your ' + FREE_LOOKS + ' free Confidential File looks.</p><p class="note">The board and risk-flag badges stay visible. Full Confidential Files unlock with access.</p></div>');
+  }
+
+  function filePanel(r) {
+    var parts = FLAG_ORDER.map(function (p) {
+      var f = (r.riskFlags && r.riskFlags[p[0]]) || { tier: 'UNSCREENED', reasons: [] };
+      var reasons = (f.reasons || []).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
+      var obs = '';
+      if (f.observed) obs = '<p class="note">Observed: ' + esc(JSON.stringify(f.observed)) + '</p>';
+      return '<h3><span class="flag t-' + esc(f.tier) + '">' + esc(p[1]) + ': ' + esc(tierText(f.tier)) + (f.partial ? ' (partial)' : '') + '</span></h3>' + obs + '<ul>' + reasons + '</ul>';
+    }).join('');
+    openModal('<button class="file close" type="button">Close</button>' +
+      '<h2>CONFIDENTIAL FILE // #' + esc(r.rank) + ' ' + esc(r.handle) + '</h2>' +
+      '<p><span class="badge">PROVISIONAL</span></p>' +
+      '<p>Trust Score: <b>' + (r.trustScore == null ? esc(r.trustStatus || 'UNRANKED') : esc(r.trustScore)) + '</b>' + (r.trustNote ? ' <span class="note">(' + esc(r.trustNote) + ')</span>' : '') + '<br>' +
+      'Cents kept: <b>' + (r.centsKept == null ? 'n/a' : esc(Math.round(r.centsKept * 100) + '¢')) + '</b>' + (r.centsKeptLabel ? ' <span class="note">(' + esc(r.centsKeptLabel) + ')</span>' : '') + '<br>' +
+      'Sell-timing screen: <b>' + esc(r.integrityScreen || 'UNSCREENED') + '</b></p>' +
+      parts +
+      '<p class="disclaimer">' + esc((board && board.disclaimer) || 'Automated risk flags for consumer protection — not accusations and not trading signals.') + '</p>');
+  }
+
+  document.getElementById('board').addEventListener('click', function (e) {
+    var btn = e.target.closest('.file'); if (!btn || !board) return;
+    var r = (board.rows || []).find(function (x) { return String(x.rank) === btn.dataset.rank; }); if (!r) return;
+    var seen = looks(), key = String(r.handle);
+    if (seen.indexOf(key) === -1) {
+      if (seen.length >= FREE_LOOKS) { gatePanel(); return; }
+      seen.push(key); saveLooks(seen);
+    }
+    filePanel(r); updateLooks();
+  });
+
+  function setStatus(s) { document.getElementById('status').textContent = s || ''; }
+
+  function loadStatic() {
+    return fetch('data/board.json', { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error('board ' + r.status); return r.json(); }).then(function (b) {
+      render(b);
+      // Static mode: refresh the live DexScreener tape in the browser (public market data only).
+      return fetch('https://api.dexscreener.com/token-boosts/top/v1').then(function (r) { return r.ok ? r.json() : []; }).then(function (list) {
+        var sol = (list || []).filter(function (x) { return x.chainId === 'solana'; }).slice(0, 12);
+        if (!sol.length) return;
+        return fetch('https://api.dexscreener.com/tokens/v1/solana/' + sol.map(function (x) { return x.tokenAddress; }).join(',')).then(function (r) { return r.ok ? r.json() : []; }).then(function (pairs) {
+          var m = {};
+          (pairs || []).forEach(function (p) { var a = p.baseToken && p.baseToken.address; if (a && (!m[a] || ((p.liquidity && p.liquidity.usd) || 0) > ((m[a].liquidity && m[a].liquidity.usd) || 0))) m[a] = p; });
+          renderTokens(sol.map(function (x) { var p = m[x.tokenAddress] || {}; return { symbol: p.baseToken && p.baseToken.symbol, mint: x.tokenAddress, url: x.url, liquidityUsd: p.liquidity && p.liquidity.usd, marketCapUsd: p.marketCap != null ? p.marketCap : p.fdv, priceChange24h: p.priceChange && p.priceChange.h24 }; }));
+          setStatus('Live tape updated ' + fmtET(new Date().toISOString()));
+        });
+      }).catch(function () {});
+    });
+  }
+
+  function loadServed() {
+    return fetch('/api/board', { cache: 'no-store' }).then(function (r) {
+      if (!r.ok || (r.headers.get('content-type') || '').indexOf('json') === -1) throw new Error('no api');
+      return r.json();
+    });
+  }
+
+  var served = false;
+  function load() {
+    setStatus('loading…');
+    return loadServed().then(function (b) { served = true; render(b); setStatus(''); })
+      .catch(function () { return loadStatic().then(function () { setStatus(''); }); })
+      .catch(function (e) { setStatus('Could not load board: ' + e.message); });
+  }
+
+  document.getElementById('refreshBtn').addEventListener('click', function () {
+    if (!served) { load(); return; }
+    setStatus('refreshing…');
+    fetch('/api/refresh', { method: 'POST' }).then(function (r) { if (!r.ok) throw new Error('refresh ' + r.status); return r.json(); })
+      .then(function (b) { render(b); setStatus('refreshed'); })
+      .catch(function () { load(); });
+  });
+
+  load();
+})();
+</script>
+</body>
+</html>
